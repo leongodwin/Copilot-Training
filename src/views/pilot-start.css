@@ -1,0 +1,30 @@
+.pilot-home { margin-block-start: 38px; }
+.pilot-options nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.pilot-mode { display: grid; align-content: start; gap: 5px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 9px; }
+.pilot-mode:hover, .pilot-mode[aria-current] { border-color: var(--blue-text); }
+.pilot-mode[aria-current] { background: var(--soft); box-shadow: inset 0 0 0 1px var(--blue-text); }
+.pilot-mode span, .pilot-exercise > p { color: var(--muted); font-size: 13px; }
+.pilot-page pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: 14px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); margin: 8px 0 12px; }
+.pilot-exercise { margin-block-start: 18px; }
+.pilot-exercise .field, .pilot-exercise .button { margin-block-start: 9px; }
+.pilot-exercise .steps { padding-inline: 0; }
+.pilot-checklist { display: grid; gap: 7px; margin-block: 12px; }
+.pilot-checklist legend { font-weight: 700; margin-block-end: 6px; }
+.pilot-checklist label { display: flex; align-items: baseline; gap: 8px; font-size: 13px; }
+.pilot-checklist input, .prompt-remember input { accent-color: var(--brand); }
+.pilot-done { display: flex; gap: 8px; align-items: center; color: var(--success) !important; font-weight: 680; }
+.pilot-example summary { cursor: pointer; color: var(--blue-text); font-weight: 690; }
+.pilot-example ul { list-style: disc; margin: 10px 0 0; padding-inline-start: 22px; font-size: 14px; }
+.pilot-manual-copy { flex-basis: 100%; }
+.learner-footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+
+.placeholder-long { grid-column: 1 / -1; }
+.prompt-field-limit { color: var(--muted); font-size: 11px; font-weight: 540; }
+.prompt-storage-note { display: grid; gap: 6px; color: var(--muted); font-size: 12px; }
+.prompt-remember { display: flex; gap: 8px; align-items: baseline; color: var(--ink); font-weight: 640; }
+.prompt-storage-note button { width: fit-content; }
+.prompt-field-warning { padding: 8px; border-radius: 6px; background: var(--warning-bg); color: var(--warning); font-size: 13px; }
+
+@media (max-width: 660px) {
+  .pilot-options nav { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,43 @@
+.learner-panel { padding: clamp(14px, 2vw, 22px); }
+.learner-subsection { margin-block-start: 18px; }
+.learner-subsection > h2 { font-size: 21px; margin-block-end: 8px; letter-spacing: -.025em; }
+.learner-section-heading { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.learner-section-heading h2, .learner-panel > h2 { font-size: 20px; line-height: 1.25; letter-spacing: -.03em; }
+.learner-panel > h2 { margin-block-end: 12px; }
+.learner-section-heading p, .access-next p, .access-note p { margin-top: 4px; color: var(--muted); font-size: 13px; }
+.learner-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 13px; margin-block-start: 13px; }
+.learner-resource .feature-foot { justify-content: flex-end; }
+.access-group { min-width: 0; margin-block-start: 15px; }
+.access-group legend { margin-block-end: 8px; font-size: 13px; font-weight: 730; }
+.access-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr)); gap: 8px; }
+.access-option { display: flex; align-items: flex-start; gap: 10px; padding: 10px; min-height: 62px; border: 1px solid var(--line); border-radius: 9px; cursor: pointer; }
+.access-option:has(:checked) { border-color: var(--blue-text); background: var(--soft); }
+.access-option input { accent-color: var(--brand); margin-top: 4px; width: 16px; height: 16px; flex: none; }
+.access-option strong { display: block; font-size: 13px; }
+.access-option small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.access-recommendations { margin-block: 23px; }
+.access-next { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; background: var(--soft); }
+.access-next > div { flex: 1; }
+.access-next .field { width: min(100%, 350px); }
+.access-note { background: var(--soft); }
+.access-note a { margin-block-start: 6px; font-size: 13px; }
+.access-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: 12px; }
+.access-practice-link { font-size: 12px; }
+.quick-route .steps { padding-inline: 0; }
+.quick-search { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-bottom: 14px; }
+.quick-search .field { flex: 1 1 235px; }
+.quick-search .meta { padding-block-end: 8px; }
+.path-tools, .home-resources { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
+.path-tools { margin-block-start: 14px; }
+.review-list .lesson-row { align-items: center; }
+.review-list .button { white-space: nowrap; }
+
+@media (max-width: 800px) {
+  .path-tools, .home-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .path-tools, .home-resources { grid-template-columns: 1fr; }
+  .access-lesson-list .lesson-row, .review-list .lesson-row { flex-wrap: wrap; }
+  .access-lesson-list .lesson-row > div, .review-list .lesson-row > div { flex: 1 1 100%; }
+}

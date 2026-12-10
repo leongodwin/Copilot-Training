@@ -1,0 +1,10 @@
+Brief a project readiness review
+Fictional practice transcript for IT & Project Management
+
+[00:08] Devon: We can proceed with the sandbox pilot. A wider rollout will need a separate gate.
+
+[00:28] Taylor: Identity testing is still open. I own capturing the acceptance evidence by Wednesday.
+
+[00:57] Fin: The runbook is ready for review. It has not been accepted by support yet.
+
+[01:19] Devon: Please keep open, awaiting review and blocked as separate states in the readiness briefing.

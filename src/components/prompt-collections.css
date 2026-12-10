@@ -1,0 +1,120 @@
+.collection-panel, .collection-form {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.collection-header, .collection-toolbar, .collection-row, .collection-checkbox {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .7rem;
+}
+
+.collection-header {
+  justify-content: space-between;
+}
+
+.collection-header h2 {
+  font-size: clamp(1.35rem, 3.25vw, 1.85rem);
+  line-height: 1.25;
+}
+
+.collection-header p, .collection-note {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.collection-toolbar {
+  align-items: end;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.collection-toolbar > .field {
+  flex: 1 1 14rem;
+  max-width: 28rem;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  align-items: start;
+  gap: .9rem;
+}
+
+.collection-variant {
+  display: grid;
+  gap: .6rem;
+  min-width: 0;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.collection-variant h3 {
+  font-size: 1rem;
+}
+
+.collection-preview summary {
+  display: list-item;
+  width: fit-content;
+  padding-block: .2rem;
+  cursor: pointer;
+  font-size: .86rem;
+}
+
+.collection-preview pre {
+  margin-top: .45rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--soft);
+  padding: .65rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  font-size: .8rem;
+}
+
+.collection-form textarea {
+  resize: vertical;
+  min-height: 5rem;
+}
+
+.collection-form .modal-actions {
+  margin-top: 0;
+}
+
+.collection-form .collection-row {
+  justify-content: space-between;
+}
+
+.collection-checkbox {
+  align-items: baseline;
+  flex-wrap: nowrap;
+  font-weight: 650;
+}
+
+.collection-checkbox input {
+  flex: none;
+  accent-color: var(--brand);
+}
+
+.collection-error {
+  border-radius: .5rem;
+  background: var(--warning-bg);
+  color: var(--warning);
+  padding: .6rem .75rem;
+  font-weight: 650;
+}
+
+@media (max-width: 460px) {
+  .collection-toolbar, .collection-header {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .collection-toolbar > .field {
+    flex-basis: auto;
+    width: 100%;
+  }
+}

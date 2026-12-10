@@ -1,0 +1,10 @@
+Hand off a customer issue between shifts
+Fictional practice transcript for Customer Service & Support
+
+[00:14] Jess: We reproduced one failed invoice export. The full customer impact is still unknown.
+
+[00:35] Alex: A smaller export succeeded in the approved test. The customer may use the smaller date range if it meets their needs.
+
+[00:58] Jess: I will check the impact scope and send the customer an update at 16:00 UTC. Restoration time is unconfirmed.
+
+[01:17] Ari: Capture those facts in the handoff. Keep the idea of another diagnostic separate from the next agreed action.

@@ -1,0 +1,12 @@
+Juniper Basin June close
+Fictional Cowork event exercise
+
+Matching example
+Subject: [JUNIPER-CLOSE-TEST] June Operations missing actual
+Body: The June Operations actual has not landed. Compare this note against the attached June close workbook and flag the gap for the controller.
+
+Non-matching example
+Subject: Juniper Basin July forecast reminder
+Body: This is a reminder about the next forecast round.
+
+Use only the attached fictional June workbook and the matching message. Propose one private draft for the controller's review. Do not send, update the workbook or enable an event trigger during this exercise.

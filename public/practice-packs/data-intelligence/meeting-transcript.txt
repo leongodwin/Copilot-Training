@@ -1,0 +1,10 @@
+Reconcile a weekly reporting discrepancy
+Fictional practice transcript for Data & Business Intelligence
+
+[00:06] Sage: We agreed the measure is completed orders from accepted feed rows in the reporting week.
+
+[00:31] Jamie: Row D-104-D is a duplicate. The accepted Partner count for Week 2 is 59.
+
+[00:56] Sage: Week 3 is still provisional and Partner has not submitted its record. I will check both feeds by Thursday.
+
+[01:17] Jamie: Keep the confirmed Week 2 total separate from Week 3 and show the excluded record ID.

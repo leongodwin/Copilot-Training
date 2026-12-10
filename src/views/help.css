@@ -1,0 +1,69 @@
+.help-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.help-page .page-heading {
+  margin-bottom: 0;
+}
+
+.help-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.help-card, .help-report {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.help-card {
+  display: flex;
+  align-items: flex-start;
+  gap: .8rem;
+}
+
+.help-card h2, .help-report h2 {
+  font-size: clamp(1.2rem, 3vw, 1.45rem);
+  line-height: 1.3;
+}
+
+.help-card p, .help-report > p {
+  max-width: 76ch;
+  color: var(--muted);
+}
+
+.help-card p, .help-card .text-link {
+  margin-top: .45rem;
+}
+
+.help-report {
+  display: grid;
+  gap: .75rem;
+}
+
+.help-fields {
+  align-items: start;
+}
+
+.help-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.help-actions p {
+  font-size: .86rem;
+}
+
+.help-note {
+  font-size: .86rem;
+}
+
+@media (max-width: 670px) {
+  .help-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

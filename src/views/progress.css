@@ -1,0 +1,245 @@
+.progress-page {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.progress-page > .page-heading {
+  margin-block-end: 0;
+}
+
+.progress-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.progress-overview-card,
+.progress-tier,
+.certificate-panel,
+.progress-backup {
+  padding: clamp(1rem, 3vw, 1.6rem);
+  min-width: 0;
+}
+
+.progress-mastery-card {
+  background: var(--soft);
+}
+
+.progress-card-heading {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-bottom: 1.15rem;
+}
+
+.progress-card-heading h2,
+.progress-panel-heading h2,
+.progress-levels > h2 {
+  font-size: clamp(1.2rem, 3vw, 1.45rem);
+  line-height: 1.22;
+}
+
+.progress-value {
+  display: flex;
+  gap: .35rem .7rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-block: 1rem .6rem;
+  color: var(--muted);
+}
+
+.progress-value strong {
+  font-size: clamp(1.85rem, 5vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: -.045em;
+  color: var(--blue-text);
+}
+
+.progress-card-actions,
+.certificate-actions,
+.progress-backup-actions,
+.progress-confirmation-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem .85rem;
+}
+
+.progress-card-actions {
+  margin-top: 1rem;
+}
+
+.progress-next {
+  color: var(--muted);
+  font-size: .875rem;
+  margin-top: .75rem;
+}
+
+.progress-levels > h2 {
+  margin: .25rem 0 .85rem;
+}
+
+.progress-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.progress-tier-heading,
+.progress-tier-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem .55rem;
+}
+
+.progress-tier h3 {
+  margin-block: .75rem .55rem;
+  font-size: 1.04rem;
+  line-height: 1.32;
+}
+
+.progress-tier-count {
+  margin-bottom: .5rem;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.progress-tier-count strong {
+  color: var(--ink);
+}
+
+.progress-award {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  color: var(--blue-text);
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.progress-module-list {
+  margin-top: .85rem;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.progress-module-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.progress-module-list a {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+  padding-block: .55rem;
+  font-size: .88rem;
+  line-height: 1.45;
+}
+
+.progress-module-list svg {
+  flex: 0 0 auto;
+  margin-top: .15rem;
+}
+
+.progress-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+}
+
+.progress-panel-heading .icon-tile {
+  flex-shrink: 0;
+}
+
+.progress-panel-heading p {
+  color: var(--muted);
+  margin-top: .34rem;
+}
+
+.certificate-panel-unlocked {
+  border-color: var(--brand);
+}
+
+.certificate-actions {
+  align-items: flex-end;
+  margin-block: 1rem;
+}
+
+.certificate-actions .field {
+  flex: 1 1 15rem;
+  margin: 0;
+}
+
+.certificate-actions input {
+  width: 100%;
+}
+
+.progress-backup-actions {
+  margin-top: 1rem;
+}
+
+.progress-confirmation-copy {
+  overflow-wrap: anywhere;
+}
+
+.progress-confirmation-actions {
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+
+.progress-error {
+  margin-top: .85rem;
+  padding: .6rem .75rem;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--brand);
+  border-radius: .35rem;
+  color: var(--ink);
+  background: var(--soft);
+}
+
+@media (max-width: 760px) {
+  .progress-summary,
+  .progress-tier-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 414px) {
+  .certificate-actions,
+  .progress-backup-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .certificate-actions .field {
+    flex-basis: auto;
+  }
+}
+
+@media print {
+  body:has(#academy-certificate),
+  body:has(#academy-certificate) .site-shell,
+  body:has(#academy-certificate) main,
+  main:has(#academy-certificate) .progress-page,
+  .certificate-panel:has(#academy-certificate) {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: white;
+  }
+
+  body:has(#academy-certificate) .site-shell > :not(main),
+  main:has(#academy-certificate) .progress-page > :not(.certificate-panel),
+  .certificate-panel:has(#academy-certificate) > :not(#academy-certificate) {
+    display: none !important;
+  }
+}
